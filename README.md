@@ -4,7 +4,7 @@ This repository contains the benchmark scripts, raw data, and plotting code for 
 manuscript
 
 > R. M. S. Farias, A. Papaluca, A. Sopena, A. J. Ferreira-Martins, Y. Kolesnyk,
-> R. D. Peddinti, X. Wang, I. Roth, T. L. Silva, L. Aolita, and S. Carrazza,
+> R. D. Peddinti, I. Roth, T. L. Silva, L. Aolita, and S. Carrazza,
 > *A comprehensive quantum information module for Qibo* (2026).
 > <!-- TODO: add the arXiv identifier and, once published, the journal reference and DOI. -->
 
