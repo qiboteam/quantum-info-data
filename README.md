@@ -37,16 +37,11 @@ Figure numbers refer to the current version of the manuscript.
 | 7 | Clifford circuits as a function of depth | `generate_clifford_depth.py`, `clifford_benchmark_depth.py` | `clifford_simulator/` |
 | 8 | Hamming-weight encoder | `hamming_weight_benchmark.py` | `hamming_weight_simulator/encoder/` |
 | 9–11 | Applications (portfolio optimisation, loss variance, GHZ fidelity) | `build_universe.py`, `egt_hw_circuit.py`, `barren_plateaus.py`, `ghz_fidelity.py` (plot: `plots_applications.py`) | `portfolio_optimization/`, `barren_plateaus/`, `ghz_fidelity/` |
-| 12 | Random quantum channels and process fidelity | `random_quantum_channel_and_process_fidelity.py` | `random_quantum_channel/`, `process_fidelity/` |
 
 Figure 6 is a circuit diagram and has no associated data. Every runtime figure above,
 except Figs. 4 and 9–11, is drawn by `plots.py`, which is organised in `# %%` cells, one per
 figure.
 
-The repository also contains scripts that are not used for any figure of the paper:
-`liouville_to_choi.py`, `kraus_to_choi.py`, and `choi_to_kraus.py` (conversions between
-superoperator representations), and `bethe_circuit.py` with
-`hamming_weight_bethe_benchmark.py` (Bethe-ansatz circuits on the Hamming-weight backend).
 
 ## Software
 
@@ -81,7 +76,7 @@ without an NVIDIA GPU.
 
 ## Running the benchmarks
 
-### Dense functions (Figs. 1–3 and 12)
+### Dense functions (Figs. 1–3)
 
 Each script times one function for one library and one number of qubits, and writes the
 runtimes to `data/<function>/`:
@@ -138,9 +133,12 @@ The full setup is given in Appendix A of the paper. In short:
   allocated to the job; all other libraries ran in single-core jobs.
 - Unless stated otherwise, each data point is the mean over 10 calls with different random
   inputs. Inputs are generated before the timer starts.
-- Runs were stopped after one hour, so some curves end before the largest system size.
-- For the CuPy backend, the timer stops when the function returns, without synchronising the
-  device.
+- Some curves end before the largest system size, where a run did not complete within the
+  time or memory available.
+- For the CuPy and TensorFlow GPU backends, the timer stops when the function returns,
+  without synchronising the device. For functions that end in an asynchronous GPU kernel
+  (`random_statevector`, `random_density_matrix`, and the fidelity of pure states), the
+  times therefore measure the kernel launch, not the GPU runtime.
 
 Running every benchmark takes a large amount of compute time, so the raw data in `data/`
 are those used for the figures of the paper.
