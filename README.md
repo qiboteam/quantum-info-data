@@ -149,7 +149,3 @@ are those used for the figures of the paper.
 
 If you use these data or scripts, please cite the paper above.
 <!-- TODO: add a BibTeX entry once the arXiv identifier is available. -->
-
-## Licence
-
-<!-- TODO: choose a licence for this repository, e.g. Apache License 2.0 as for Qibo. -->
