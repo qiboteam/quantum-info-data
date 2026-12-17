@@ -32,11 +32,11 @@ Figure numbers refer to the current version of the manuscript.
 | 1 | Haar-random states and unitaries | `random_statevector.py`, `random_unitary.py` | `random_statevector/`, `random_unitary/` |
 | 2 | Random density matrices and their entropy | `entropy_and_random_density_matrix.py` | `random_density_matrix/`, `entropy/` |
 | 3 | Fidelity and purity | `fidelity_and_purity.py` | `fidelity/`, `purity/` |
-| 4 | Lie closure (runtime and memory) | <!-- TODO --> | <!-- TODO --> |
+| 4 | Lie closure (runtime and memory) | `lie_closure_benchmark.py` (plot: `plots_applications.py`) | `lie_closure/` |
 | 5 | Random Clifford circuits | `generate_clifford_dataset.py`, `clifford_benchmark.py` | `clifford_simulator/` |
 | 7 | Clifford circuits as a function of depth | `generate_clifford_depth.py`, `clifford_benchmark_depth.py` | `clifford_simulator/` |
-| 8 | Hamming-weight encoder | <!-- TODO --> | `hamming_weight_simulator/encoder/` |
-| 9–11 | Applications (portfolio optimisation, loss variance, GHZ fidelity) | <!-- TODO --> | <!-- TODO --> |
+| 8 | Hamming-weight encoder | `hamming_weight_benchmark.py` | `hamming_weight_simulator/encoder/` |
+| 9–11 | Applications (portfolio optimisation, loss variance, GHZ fidelity) | `build_universe.py`, `egt_hw_circuit.py`, `barren_plateaus.py`, `ghz_fidelity.py` (plot: `plots_applications.py`) | `portfolio_optimization/`, `barren_plateaus/`, `ghz_fidelity/` |
 | 12 | Random quantum channels and process fidelity | `random_quantum_channel_and_process_fidelity.py` | `random_quantum_channel/`, `process_fidelity/` |
 
 Figure 6 is a circuit diagram and has no associated data. Every runtime figure above,
