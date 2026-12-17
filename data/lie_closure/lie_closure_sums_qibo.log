@@ -1,0 +1,3 @@
+[Qibo 0.3.8|INFO|2026-11-13 14:30:07]: Using numpy backend on /CPU:0
+versions: {'qibo': '0.3.8', 'pennylane': '0.45.1', 'paulie': '0.2.3', 'numpy': '2.5.4'}
+[timeout] qibo sums n=14 rep=0 dim=None t=nans mem=nanMiB rss+=nanMiB 

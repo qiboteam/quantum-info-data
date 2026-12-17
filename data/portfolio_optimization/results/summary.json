@@ -1,0 +1,208 @@
+{
+ "n": 150,
+ "k": 4,
+ "dimension": 20260275,
+ "source": "csv",
+ "config": {
+  "n": 150,
+  "k": 4,
+  "source": "csv",
+  "prices_csv": "../data/portfolio_optimization/prices_top150_2023-01-01_2026-01-01.csv",
+  "steps": 200,
+  "init": "mean_field",
+  "init_strength": 1.0,
+  "dtype": "float64",
+  "extra_args": []
+ },
+ "mode": "encoder circuit executed on HammingWeightBackend at every evaluation (compiled execution)",
+ "encoder_gates": 20260274,
+ "final_expected_objective": -0.9999470860595547,
+ "exact_objective": -0.9999473129995582,
+ "relative_error": 2.269519608740849e-07,
+ "exact_probability": 0.9999793776158042,
+ "exact_selected_tickers": [
+  "APP",
+  "NVDA",
+  "PLTR",
+  "WDC"
+ ],
+ "top_solutions": [
+  {
+   "hw_index": 12857675,
+   "selected_indices": [
+    15,
+    102,
+    111,
+    143
+   ],
+   "selected_tickers": [
+    "APP",
+    "NVDA",
+    "PLTR",
+    "WDC"
+   ],
+   "probability": 0.9999793776158042,
+   "objective": -0.9999473129995582
+  },
+  {
+   "hw_index": 12975914,
+   "selected_indices": [
+    15,
+    55,
+    102,
+    111
+   ],
+   "selected_tickers": [
+    "APP",
+    "GE",
+    "NVDA",
+    "PLTR"
+   ],
+   "probability": 1.830210424087405e-05,
+   "objective": -0.9893524195577457
+  },
+  {
+   "hw_index": 12857694,
+   "selected_indices": [
+    15,
+    102,
+    111,
+    124
+   ],
+   "selected_tickers": [
+    "APP",
+    "NVDA",
+    "PLTR",
+    "STX"
+   ],
+   "probability": 2.3126704150308526e-06,
+   "objective": -0.9877880660677535
+  },
+  {
+   "hw_index": 436729,
+   "selected_indices": [
+    91,
+    106,
+    134,
+    136
+   ],
+   "selected_tickers": [
+    "MRNA",
+    "PFE",
+    "UNH",
+    "UPS"
+   ],
+   "probability": 2.127399927987536e-09,
+   "objective": 0.24628591406736547
+  },
+  {
+   "hw_index": 4114697,
+   "selected_indices": [
+    48,
+    91,
+    106,
+    136
+   ],
+   "selected_tickers": [
+    "ELV",
+    "MRNA",
+    "PFE",
+    "UPS"
+   ],
+   "probability": 8.02793218034975e-11,
+   "objective": 0.24258742407605635
+  },
+  {
+   "hw_index": 13225176,
+   "selected_indices": [
+    15,
+    16,
+    102,
+    111
+   ],
+   "selected_tickers": [
+    "APP",
+    "AVGO",
+    "NVDA",
+    "PLTR"
+   ],
+   "probability": 7.101330488918293e-12,
+   "objective": -0.9819403283423191
+  },
+  {
+   "hw_index": 12944210,
+   "selected_indices": [
+    15,
+    63,
+    102,
+    111
+   ],
+   "selected_tickers": [
+    "APP",
+    "HWM",
+    "NVDA",
+    "PLTR"
+   ],
+   "probability": 3.956434544216131e-12,
+   "objective": -0.9805306543004241
+  },
+  {
+   "hw_index": 12869193,
+   "selected_indices": [
+    15,
+    93,
+    111,
+    130
+   ],
+   "selected_tickers": [
+    "APP",
+    "MRVL",
+    "PLTR",
+    "TSLA"
+   ],
+   "probability": 3.930460558767233e-12,
+   "objective": -0.8014108129151545
+  },
+  {
+   "hw_index": 13122313,
+   "selected_indices": [
+    15,
+    29,
+    111,
+    130
+   ],
+   "selected_tickers": [
+    "APP",
+    "CDNS",
+    "PLTR",
+    "TSLA"
+   ],
+   "probability": 3.803984944860131e-12,
+   "objective": -0.7945709177852817
+  },
+  {
+   "hw_index": 13029789,
+   "selected_indices": [
+    15,
+    44,
+    93,
+    111
+   ],
+   "selected_tickers": [
+    "APP",
+    "DELL",
+    "MRVL",
+    "PLTR"
+   ],
+   "probability": 3.790997552079205e-12,
+   "objective": -0.7933663527250804
+  }
+ ],
+ "iterations": 120,
+ "elapsed_seconds": 2841.739518055998,
+ "circuit_executions": 887,
+ "mean_execution_seconds": 2.460518890412552,
+ "max_deviation_executed_vs_target": 2.8716029554232136e-11,
+ "coefficient_scale": 0.3796396177062455,
+ "coefficient_bound_shift": 17.0
+}

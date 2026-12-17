@@ -1,0 +1,20 @@
+[Qibo 0.3.8|INFO|2026-11-13 14:30:07]: Using numpy backend on /CPU:0
+versions: {'qibo': '0.3.8', 'pennylane': '0.45.1', 'paulie': '0.2.3', 'numpy': '2.5.4'}
+[ok] pennylane sums n=4 rep=0 dim=1 t=0.0002491s mem=0.0049MiB rss+=0.0195MiB 
+[ok] pennylane sums n=4 rep=1 dim=1 t=0.0002829s mem=0.0049MiB rss+=0.0195MiB 
+[ok] pennylane sums n=4 rep=2 dim=1 t=0.0002715s mem=0.0049MiB rss+=0.0195MiB 
+[ok] pennylane sums n=5 rep=0 dim=5 t=0.001256s mem=0.0255MiB rss+=0.0195MiB 
+[ok] pennylane sums n=5 rep=1 dim=5 t=0.001329s mem=0.0255MiB rss+=0.0195MiB 
+[ok] pennylane sums n=5 rep=2 dim=5 t=0.00129s mem=0.0255MiB rss+=0.0195MiB 
+[ok] pennylane sums n=6 rep=0 dim=16 t=0.006758s mem=0.106MiB rss+=0.0703MiB 
+[ok] pennylane sums n=6 rep=1 dim=16 t=0.007229s mem=0.106MiB rss+=0.0234MiB 
+[ok] pennylane sums n=6 rep=2 dim=16 t=0.007018s mem=0.106MiB rss+=0.0781MiB 
+[ok] pennylane sums n=7 rep=0 dim=58 t=0.0758s mem=0.919MiB rss+=1.46MiB 
+[ok] pennylane sums n=7 rep=1 dim=58 t=0.09059s mem=0.919MiB rss+=1.47MiB 
+[ok] pennylane sums n=7 rep=2 dim=58 t=0.09301s mem=0.919MiB rss+=1.45MiB 
+[ok] pennylane sums n=8 rep=0 dim=179 t=3.281s mem=8.08MiB rss+=14.6MiB 
+[ok] pennylane sums n=8 rep=1 dim=179 t=3.359s mem=8.08MiB rss+=14.6MiB 
+[ok] pennylane sums n=8 rep=2 dim=179 t=2.769s mem=8.08MiB rss+=14.1MiB 
+[ok] pennylane sums n=9 rep=0 dim=580 t=582.6s mem=90.7MiB rss+=151MiB 
+[timeout] pennylane sums n=10 rep=0 dim=None t=nans mem=nanMiB rss+=nanMiB 
+[skip] pennylane sums n=11: failed at smaller n

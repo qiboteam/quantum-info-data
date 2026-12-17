@@ -1,0 +1,11 @@
+{
+ "n": 150,
+ "k": 4,
+ "source": "csv",
+ "prices_csv": "../data/portfolio_optimization/prices_top150_2023-01-01_2026-01-01.csv",
+ "steps": 200,
+ "init": "mean_field",
+ "init_strength": 1.0,
+ "dtype": "float64",
+ "extra_args": []
+}
